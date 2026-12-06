@@ -1,3 +1,6 @@
+![Full Stack Developer](https://raw.githubusercontent.com/parvez365/parvez365/main/Full%20Stack%20Developer.jpg)
+
+
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&width=600&lines=Hi+I+am+Full+Stack+Developer;Building+Web+Products+and+applications)](https://git.io/typing-svg)
 
 
